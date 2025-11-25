@@ -1,0 +1,13 @@
+# Ignorar directorio interno de Vagrant (discos, logs, etc)
+.vagrant/
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar archivos temporales generados por nuestros scripts
+join.sh
+admin.conf
+
+# Ignorar logs
+*.log
